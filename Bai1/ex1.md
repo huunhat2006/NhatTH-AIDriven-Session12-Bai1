@@ -1,6 +1,6 @@
 # Bài 1: Đỏ đúng lý do hay sai lý do
 
-Họ tên: Nguyễn Đăng Quang
+Họ tên: Trần Hữu Nhật
 Lớp: ...
 
 Hà viết năm bản nháp test cho Task 1 của plan "tìm kiếm và lọc" (hàm `foldText(text)` trong `src/utils/text.js`, chưa có code). Các bản nháp nằm ở `todo-api/draft-tests/`. Đề và tiêu chí: `todo-api/docs/specs/search-and-filter.md` (tiêu chí 2 đến 6), Task 1 trong `todo-api/docs/plans/search-and-filter.md`.
